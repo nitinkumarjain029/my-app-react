@@ -1,4 +1,4 @@
-# My First React Project ⚛️
+# React Project ⚛️
 
 This is my first GitHub project built using React.js. It is a basic React application created while exploring React setup, project structure, and frontend development fundamentals.
 
